@@ -1,0 +1,361 @@
+/* ========================================
+   템플릿 목록 페이지
+   ======================================== */
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.template-main {
+    flex: 1 0 auto;
+}
+
+.template-main>.content-container {
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+
+
+/* 페이지 제목 및 설명 */
+
+.template-page-heading {
+    margin-bottom: 40px;
+}
+
+.template-page-heading h1 {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+
+.template-page-heading p {
+    margin: 16px 0 0;
+    color: var(--secondary-text-color);
+    line-height: 1.7;
+}
+
+.template-page-heading h1:focus {
+    outline: none;
+}
+
+
+/* ========================================
+   플랫폼 카드 목록
+   ======================================== */
+
+.template-platform-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--desktop-gap);
+}
+
+.template-platform-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 180px;
+    padding: 24px;
+
+    color: var(--text-color);
+    font: inherit;
+    text-align: left;
+
+    background-color: var(--panel-color);
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+
+    cursor: pointer;
+
+    transition:
+        border-color 150ms ease,
+        background-color 150ms ease;
+}
+
+.template-platform-card:hover {
+    border-color: var(--primary-color);
+    background-color: var(--background-color);
+}
+
+.template-platform-card:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.template-platform-title {
+    display: block;
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.template-platform-description {
+    display: block;
+    color: var(--secondary-text-color);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   플랫폼 상세 화면
+   ======================================== */
+
+.template-detail-view,
+.template-platform-detail,
+.template-format-panel {
+    min-width: 0;
+}
+
+.template-back-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin: 0 0 24px;
+    padding: 0;
+
+    color: var(--primary-color);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+
+    background-color: transparent;
+    border: 0;
+    cursor: pointer;
+}
+
+.template-back-button:hover {
+    text-decoration: underline;
+}
+
+.template-back-button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   인스타그램 규격 선택 탭
+   ======================================== */
+
+.template-format-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    margin-bottom: 32px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.template-format-tab {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    min-height: 52px;
+    padding: 12px 16px;
+
+    color: var(--secondary-text-color);
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+
+    background-color: transparent;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+
+    cursor: pointer;
+}
+
+.template-format-tab:hover {
+    color: var(--primary-color);
+    background-color: var(--panel-color);
+}
+
+.template-format-tab[aria-selected="true"] {
+    color: var(--primary-color);
+    font-weight: 700;
+    border-bottom-color: var(--primary-color);
+}
+
+.template-format-tab:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: -4px;
+}
+
+
+/* ========================================
+   템플릿 규격 및 디자인 목록
+   ======================================== */
+
+.template-format-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.template-format-heading h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    line-height: 1.4;
+}
+
+.template-format-size {
+    color: var(--secondary-text-color);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.template-design-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--desktop-gap);
+}
+
+.template-design-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    min-width: 0;
+    min-height: 160px;
+    padding: 20px;
+
+    background-color: var(--panel-color);
+    border: 1px solid var(--border-color);
+}
+
+.template-design-card h3 {
+    margin: 0;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+}
+
+.template-design-card p {
+    margin: 0;
+    color: var(--secondary-text-color);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+.template-status {
+    display: inline-block;
+
+    margin-top: auto;
+    padding-top: 8px;
+
+    color: var(--secondary-text-color);
+    font-size: 0.75rem;
+}
+
+
+/* ========================================
+   태블릿
+   ======================================== */
+
+@media (max-width: 900px) {
+    .template-design-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ========================================
+   모바일
+   ======================================== */
+
+@media (max-width: 767px) {
+    .template-main>.content-container {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .template-page-heading {
+        margin-bottom: 32px;
+    }
+
+    .template-page-heading h1 {
+        font-size: 1.625rem;
+    }
+
+    .template-platform-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--mobile-gap);
+    }
+
+    .template-platform-card {
+        min-height: 132px;
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .template-platform-title {
+        font-size: 1.25rem;
+    }
+
+    .template-format-tabs {
+        margin-bottom: 24px;
+    }
+
+    .template-format-tab {
+        min-height: 48px;
+        padding: 12px 8px;
+        font-size: 0.9375rem;
+    }
+
+    .template-format-heading {
+        margin-bottom: 20px;
+    }
+
+    .template-format-heading h2 {
+        font-size: 1.125rem;
+    }
+
+    .template-design-list {
+        gap: var(--mobile-gap);
+    }
+
+    .template-design-card {
+        min-height: 140px;
+        padding: 16px;
+    }
+
+    .template-design-card h3 {
+        font-size: 1rem;
+    }
+}
+
+
+/* 매우 좁은 모바일 화면 */
+
+@media (max-width: 380px) {
+    .template-design-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
+/* 모션 감소 설정 */
+
+@media (prefers-reduced-motion: reduce) {
+    .template-platform-card {
+        transition: none;
+    }
+}

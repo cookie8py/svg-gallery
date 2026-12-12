@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="환경 캠페인, SNS 게시물 및 발표자료 제작을 위한 SVG 템플릿을 제공합니다."
+    >
+
+    <title>
+        템플릿 | Climate SVG Gallery
+    </title>
+
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/templates.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="site-container">
+            <p class="site-name">
+                <span>Our climate future is not decided.</span>
+                <span>What we do still matters.</span>
+            </p>
+
+            <nav aria-label="주요 메뉴"></nav>
+        </div>
+    </header>
+
+    <main class="template-main">
+        <div class="content-container">
+
+            <!-- 플랫폼 목록 -->
+
+            <section
+                class="template-platform-view"
+                data-platform-view
+                aria-labelledby="platform-heading"
+            >
+                <div class="template-page-heading">
+                    <h1 id="platform-heading" tabindex="-1">
+                        템플릿
+                    </h1>
+
+                    <p>
+                        환경 문제를 알리기 위한 시각자료를 만들어 보세요.
+                    </p>
+                </div>
+
+                <div class="template-platform-list">
+
+                    <button
+                        class="template-platform-card"
+                        type="button"
+                        data-platform="instagram"
+                    >
+                        <span class="template-platform-title">
+                            인스타그램
+                        </span>
+
+                        <span class="template-platform-description">
+                            환경 캠페인과 정보 전달을 위한
+                            SNS 게시물을 제작하세요.
+                        </span>
+                    </button>
+
+                    <button
+                        class="template-platform-card"
+                        type="button"
+                        data-platform="youtube"
+                    >
+                        <span class="template-platform-title">
+                            유튜브
+                        </span>
+
+                        <span class="template-platform-description">
+                            영상의 핵심 메시지를 전달하는
+                            썸네일을 제작하세요.
+                        </span>
+                    </button>
+
+                    <button
+                        class="template-platform-card"
+                        type="button"
+                        data-platform="presentation"
+                    >
+                        <span class="template-platform-title">
+                            프레젠테이션
+                        </span>
+
+                        <span class="template-platform-description">
+                            환경 교육과 발표에 활용할
+                            시각자료를 제작하세요.
+                        </span>
+                    </button>
+
+                </div>
+            </section>
+
+            <!-- 플랫폼 상세 화면 -->
+
+            <div
+                class="template-detail-view"
+                data-detail-view
+                hidden
+            >
+                <button
+                    class="template-back-button"
+                    type="button"
+                    data-platform-back
+                >
+                    ← 플랫폼 목록으로
+                </button>
+
+                <!-- 인스타그램 -->
+
+                <section
+                    class="template-platform-detail"
+                    data-platform-detail="instagram"
+                    aria-labelledby="instagram-heading"
+                    hidden
+                >
+                    <div class="template-page-heading">
+                        <h1 id="instagram-heading" tabindex="-1">
+                            인스타그램 템플릿
+                        </h1>
+
+                        <p>
+                            게시물의 비율과 원하는 디자인을 선택하세요.
+                        </p>
+                    </div>
+
+                    <div
+                        class="template-format-tabs"
+                        role="tablist"
+                        aria-label="인스타그램 이미지 비율"
+                    >
+                        <button
+                            class="template-format-tab"
+                            id="portrait-tab"
+                            type="button"
+                            role="tab"
+                            aria-selected="true"
+                            aria-controls="portrait-panel"
+                            tabindex="0"
+                            data-format="portrait"
+                        >
+                            세로형 (4:5)
+                        </button>
+
+                        <button
+                            class="template-format-tab"
+                            id="square-tab"
+                            type="button"
+                            role="tab"
+                            aria-selected="false"
+                            aria-controls="square-panel"
+                            tabindex="-1"
+                            data-format="square"
+                        >
+                            정방형 (1:1)
+                        </button>
+                    </div>
+
+                    <!-- 인스타그램 세로형 -->
+
+                    <section
+                        class="template-format-panel"
+                        id="portrait-panel"
+                        role="tabpanel"
+                        aria-labelledby="portrait-tab"
+                        data-format-panel="portrait"
+                    >
+                        <div class="template-format-heading">
+                            <h2>세로형 템플릿</h2>
+
+                            <span class="template-format-size">
+                                1080 × 1350 px
+                            </span>
+                        </div>
+
+                        <div class="template-design-list">
+                            <article class="template-design-card">
+                                <h3>메시지 중심형</h3>
+                                <p>환경 캠페인 및 행동 촉구</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+
+                            <article class="template-design-card">
+                                <h3>일러스트 설명형</h3>
+                                <p>생태 및 환경 문제 설명</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+
+                            <article class="template-design-card">
+                                <h3>비교 분석형</h3>
+                                <p>두 대상 또는 정책 비교</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+
+                            <article class="template-design-card">
+                                <h3>정보 중심형</h3>
+                                <p>연구 결과 및 뉴스 요약</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- 인스타그램 정방형 -->
+
+                    <section
+                        class="template-format-panel"
+                        id="square-panel"
+                        role="tabpanel"
+                        aria-labelledby="square-tab"
+                        data-format-panel="square"
+                        hidden
+                    >
+                        <div class="template-format-heading">
+                            <h2>정방형 템플릿</h2>
+
+                            <span class="template-format-size">
+                                1080 × 1080 px
+                            </span>
+                        </div>
+
+                        <div class="template-design-list">
+                            <article class="template-design-card">
+                                <h3>메시지 중심형</h3>
+                                <p>짧고 강렬한 환경 메시지</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+
+                            <article class="template-design-card">
+                                <h3>일러스트 중심형</h3>
+                                <p>생태 및 동물 소개</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+
+                            <article class="template-design-card">
+                                <h3>정보 요약형</h3>
+                                <p>핵심 환경 정보 요약</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+
+                            <article class="template-design-card">
+                                <h3>비교형</h3>
+                                <p>전후 상태 또는 대상 비교</p>
+                                <span class="template-status">준비 중</span>
+                            </article>
+                        </div>
+                    </section>
+                </section>
+
+                <!-- 유튜브 -->
+
+                <section
+                    class="template-platform-detail"
+                    data-platform-detail="youtube"
+                    aria-labelledby="youtube-heading"
+                    hidden
+                >
+                    <div class="template-page-heading">
+                        <h1 id="youtube-heading" tabindex="-1">
+                            유튜브 템플릿
+                        </h1>
+
+                        <p>
+                            영상의 주제에 어울리는 썸네일 디자인을 선택하세요.
+                        </p>
+                    </div>
+
+                    <div class="template-format-heading">
+                        <h2>썸네일 (16:9)</h2>
+
+                        <span class="template-format-size">
+                            1280 × 720 px
+                        </span>
+                    </div>
+
+                    <div class="template-design-list">
+                        <article class="template-design-card">
+                            <h3>좌측 제목형</h3>
+                            <p>왼쪽에 제목을 배치하는 디자인</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+
+                        <article class="template-design-card">
+                            <h3>우측 제목형</h3>
+                            <p>오른쪽에 제목을 배치하는 디자인</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+
+                        <article class="template-design-card">
+                            <h3>중앙 중첩형</h3>
+                            <p>일러스트와 큰 제목을 중첩하는 디자인</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+
+                        <article class="template-design-card">
+                            <h3>대비 강조형</h3>
+                            <p>두 대상의 차이를 강조하는 디자인</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- 프레젠테이션 -->
+
+                <section
+                    class="template-platform-detail"
+                    data-platform-detail="presentation"
+                    aria-labelledby="presentation-heading"
+                    hidden
+                >
+                    <div class="template-page-heading">
+                        <h1 id="presentation-heading" tabindex="-1">
+                            프레젠테이션 템플릿
+                        </h1>
+
+                        <p>
+                            발표자료에 활용할 시각자료 디자인을 선택하세요.
+                        </p>
+                    </div>
+
+                    <div class="template-format-heading">
+                        <h2>발표자료 (16:9)</h2>
+
+                        <span class="template-format-size">
+                            1920 × 1080 px
+                        </span>
+                    </div>
+
+                    <div class="template-design-list">
+                        <article class="template-design-card">
+                            <h3>표지형</h3>
+                            <p>발표 제목 및 주제 소개</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+
+                        <article class="template-design-card">
+                            <h3>주제 설명형</h3>
+                            <p>환경 문제의 상세 설명</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+
+                        <article class="template-design-card">
+                            <h3>비교 분석형</h3>
+                            <p>두 정책 또는 연구 결과 비교</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+
+                        <article class="template-design-card">
+                            <h3>단계 설명형</h3>
+                            <p>과정 및 인과관계 설명</p>
+                            <span class="template-status">준비 중</span>
+                        </article>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-container">
+            <p>Climate SVG Gallery</p>
+        </div>
+    </footer>
+
+    <script
+        type="module"
+        src="./js/templates/catalog.js"
+    ></script>
+</body>
+</html>
