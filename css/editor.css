@@ -1,0 +1,465 @@
+/* ========================================
+   템플릿 편집기 페이지
+   ======================================== */
+
+.editor-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.editor-main {
+    flex: 1 0 auto;
+    min-width: 0;
+}
+
+.editor-main>.content-container {
+    padding-top: 48px;
+    padding-bottom: 72px;
+}
+
+
+/* ========================================
+   템플릿 목록 복귀
+   ======================================== */
+
+.editor-back-link {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 44px;
+    margin-bottom: 24px;
+
+    color: var(--primary-color);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.editor-back-link:hover {
+    text-decoration: underline;
+}
+
+.editor-back-link:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   페이지 제목
+   ======================================== */
+
+.editor-page-heading {
+    margin-bottom: 32px;
+}
+
+.editor-page-heading h1 {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+
+.editor-page-heading p {
+    margin: 16px 0 0;
+
+    color: var(--secondary-text-color);
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   편집 작업 영역
+   ======================================== */
+
+.editor-workspace {
+    min-width: 0;
+}
+
+
+/* ========================================
+   상단 도구 영역
+   ======================================== */
+
+.editor-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+    margin-bottom: 24px;
+    padding: 16px;
+
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+}
+
+.editor-template-information {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    gap: 6px;
+}
+
+.editor-template-name {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+.editor-template-size {
+    color: var(--secondary-text-color);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.editor-toolbar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* ========================================
+   편집기 버튼
+   ======================================== */
+
+.editor-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+    padding: 10px 16px;
+
+    color: var(--text-color);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+
+    cursor: pointer;
+}
+
+.editor-button--primary {
+    color: var(--background-color);
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.editor-button:not(:disabled):hover {
+    border-color: var(--primary-color);
+}
+
+.editor-button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+.editor-button:disabled {
+    color: var(--secondary-text-color);
+    background-color: var(--panel-color);
+    border-color: var(--border-color);
+
+    cursor: default;
+}
+
+
+/* ========================================
+   미리보기 및 편집 패널 레이아웃
+   ======================================== */
+
+.editor-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr) minmax(280px, 320px);
+
+    align-items: start;
+
+    gap: var(--desktop-gap);
+    min-width: 0;
+}
+
+
+/* ========================================
+   템플릿 미리보기
+   ======================================== */
+
+.editor-preview {
+    min-width: 0;
+}
+
+.editor-section-heading {
+    display: flex;
+    align-items: center;
+
+    min-height: 28px;
+    margin-bottom: 16px;
+}
+
+.editor-section-heading h2 {
+    margin: 0;
+
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+.editor-canvas-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 520px;
+    padding: 32px;
+
+    overflow: hidden;
+
+    background-color: var(--panel-color);
+    border: 1px solid var(--border-color);
+}
+
+
+/* 미리보기 초기 상태 */
+
+.editor-canvas-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 280px;
+    gap: 12px;
+    padding: 24px;
+
+    color: var(--secondary-text-color);
+    text-align: center;
+
+    background-color: var(--background-color);
+    border: 1px dashed var(--border-color);
+}
+
+.editor-canvas-placeholder p {
+    margin: 0;
+
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.editor-canvas-placeholder span {
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+
+/* 실제 SVG 미리보기 연결 영역 */
+
+.editor-canvas-area>svg {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    min-width: 0;
+
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   편집 패널
+   ======================================== */
+
+.editor-panel {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    margin-top: 44px;
+
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+}
+
+.editor-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex: 0 0 auto;
+    min-height: 60px;
+    padding: 16px 20px;
+
+    border-bottom: 1px solid var(--border-color);
+}
+
+.editor-panel-header h2 {
+    margin: 0;
+
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+.editor-panel-content {
+    flex: 1 1 auto;
+
+    min-width: 0;
+    min-height: 0;
+    max-height: 458px;
+    padding: 20px;
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+.editor-panel-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 180px;
+    padding: 16px;
+
+    color: var(--secondary-text-color);
+    text-align: center;
+}
+
+.editor-panel-placeholder p {
+    margin: 0;
+
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   태블릿
+   ======================================== */
+
+@media (max-width: 900px) {
+
+    .editor-layout {
+        grid-template-columns:
+            minmax(0, 1fr) minmax(240px, 280px);
+
+        gap: 16px;
+    }
+
+    .editor-canvas-area {
+        min-height: 440px;
+        padding: 24px;
+    }
+
+}
+
+
+/* ========================================
+   모바일
+   ======================================== */
+
+@media (max-width: 767px) {
+
+    .editor-main>.content-container {
+        padding-top: 32px;
+        padding-bottom: 48px;
+    }
+
+    .editor-back-link {
+        margin-bottom: 16px;
+    }
+
+    .editor-page-heading {
+        margin-bottom: 24px;
+    }
+
+    .editor-page-heading h1 {
+        font-size: 1.625rem;
+    }
+
+    .editor-page-heading p {
+        font-size: 0.9375rem;
+    }
+
+    .editor-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 16px;
+        margin-bottom: 20px;
+        padding: 16px;
+    }
+
+    .editor-toolbar-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+    .editor-toolbar-actions .editor-button {
+        width: 100%;
+        min-width: 0;
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .editor-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--mobile-gap);
+    }
+
+    .editor-section-heading {
+        margin-bottom: 12px;
+    }
+
+    .editor-canvas-area {
+        min-height: 320px;
+        padding: 16px;
+    }
+
+    .editor-canvas-placeholder {
+        min-height: 240px;
+        padding: 16px;
+    }
+
+    .editor-panel {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .editor-panel-header {
+        min-height: 52px;
+        padding: 12px 16px;
+    }
+
+    .editor-panel-content {
+        max-height: 40vh;
+        max-height: 40dvh;
+        padding: 16px;
+
+        scrollbar-width: none;
+    }
+
+    .editor-panel-content::-webkit-scrollbar {
+        display: none;
+    }
+
+    .editor-panel-placeholder {
+        min-height: 120px;
+    }
+
+}

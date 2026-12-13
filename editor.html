@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="환경 문제의 정보 전달을 위한 SVG 템플릿 편집기입니다."
+    >
+
+    <title>
+        템플릿 편집기 | Climate SVG Gallery
+    </title>
+
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/components.css">
+    <link rel="stylesheet" href="./css/editor.css">
+</head>
+
+<body class="editor-page">
+
+    <header class="site-header">
+        <div class="site-container">
+            <p class="site-name">
+                <span>Our climate future is not decided.</span>
+                <span>What we do still matters.</span>
+            </p>
+
+            <nav aria-label="주요 메뉴"></nav>
+        </div>
+    </header>
+
+    <main class="editor-main">
+        <div class="content-container">
+
+            <!-- 템플릿 목록 복귀 -->
+
+            <a
+                class="editor-back-link"
+                href="./templates.html"
+            >
+                ← 템플릿 목록으로
+            </a>
+
+            <!-- 페이지 제목 -->
+
+            <div class="editor-page-heading">
+                <h1>템플릿 편집기</h1>
+
+                <p>
+                    환경 문제를 알리기 위한 시각자료를 만들어 보세요.
+                </p>
+            </div>
+
+            <!-- 편집기 -->
+
+            <section
+                class="editor-workspace"
+                aria-label="템플릿 편집 작업 영역"
+            >
+
+                <!-- 상단 도구 영역 -->
+
+                <div class="editor-toolbar">
+
+                    <div class="editor-template-information">
+                        <span
+                            class="editor-template-name"
+                            data-template-name
+                        >
+                            선택된 템플릿 없음
+                        </span>
+
+                        <span
+                            class="editor-template-size"
+                            data-template-size
+                            hidden
+                        ></span>
+                    </div>
+
+                    <div class="editor-toolbar-actions">
+
+                        <button
+                            class="editor-button"
+                            type="button"
+                            data-editor-settings
+                            disabled
+                        >
+                            디자인 설정
+                        </button>
+
+                        <button
+                            class="editor-button editor-button--primary"
+                            type="button"
+                            data-editor-download
+                            disabled
+                        >
+                            다운로드
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- 미리보기 및 편집 패널 -->
+
+                <div class="editor-layout">
+
+                    <!-- 템플릿 미리보기 -->
+
+                    <section
+                        class="editor-preview"
+                        aria-labelledby="editor-preview-heading"
+                    >
+
+                        <div class="editor-section-heading">
+                            <h2 id="editor-preview-heading">
+                                미리보기
+                            </h2>
+                        </div>
+
+                        <div
+                            class="editor-canvas-area"
+                            data-editor-canvas
+                        >
+                            <div class="editor-canvas-placeholder">
+
+                                <p>
+                                    템플릿 미리보기
+                                </p>
+
+                                <span>
+                                    선택된 템플릿이 없습니다.
+                                </span>
+
+                            </div>
+                        </div>
+
+                    </section>
+
+                    <!-- 편집 패널 -->
+
+                    <aside
+                        class="editor-panel"
+                        aria-labelledby="editor-panel-heading"
+                        data-editor-panel
+                    >
+
+                        <div class="editor-panel-header">
+
+                            <h2 id="editor-panel-heading">
+                                편집
+                            </h2>
+
+                        </div>
+
+                        <div
+                            class="editor-panel-content"
+                            data-editor-panel-content
+                        >
+
+                            <div class="editor-panel-placeholder">
+
+                                <p>
+                                    편집할 영역을 선택해 주세요.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-container">
+            <p>Climate SVG Gallery</p>
+        </div>
+    </footer>
+
+</body>
+</html>
